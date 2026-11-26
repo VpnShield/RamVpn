@@ -1,1 +1,24 @@
-0
+{
+"Title": "☆ New Update ☆",
+"Description": "Hello dear friend 🌺\n\n- This version is outdated. Get the new, high-speed, modded version from our Telegram channel 🤍",
+"Link": "tg://resolve?domain=Vpn_Shield",
+"ColorWave": "#FFFF00",
+"Color": "#FFFF00",
+"ColorWaveTwo": "#FFD600",
+"ColorBackGround": "#ffffff",
+"TitleGravity": "center",
+"MessageGravity": "center",
+"ColorMessage": "#ff323232",
+"ColorTitle": "#ff111111",
+"ColorBtn": "#ffffff",
+"ColorBtnBg": "#00a043",
+"ColorBtnCancell": "#ffffff",
+"ColorBtnCancellBg": "#e90000",
+"Cancellable": "true",
+"MessageID": "1",
+"ShowTime": "999",
+"Button": "  Get the new version  ",
+"ButtonCancell": " Later ",
+"Closure": "true",
+"Show": "on"
+}
